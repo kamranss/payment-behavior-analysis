@@ -82,16 +82,15 @@ To see if payment choices differ by **city** and **gender**, and how these insig
 ---
 
 ## 🔗 Resources
-- 📝 **Medium Article:** [Visual Insights on Payment Behavior by City & Gender](#)  
-- 💻 **Portfolio:** [kamranss.github.io](#)  
-- 📂 **Dataset Source:** [Kaggle - Supermarket Sales Data](#)
+- 📝 **Medium Article:** [https://medium.com/@mr.kamran.suleyman/visual-insights-on-payment-behavior-by-city-and-gender-7bf817741789](#)  
+- 📂 **Dataset Source:** [Kaggle](#)
 
 ---
 
 ### ✨ Author
-**Mr. Kamran Suleyman**  
-📧 [mr.kamran.suleyman@gmail.com](mailto:mr.kamran.suleyman@gmail.com)  
-📍 Saint Louis University | Data & Analytics Projects
+**Mr. Kamran SS**  
+
+
 
 ---
 
